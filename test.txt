@@ -1,3 +1,2 @@
 
-city : indor
-
+city : chennai
